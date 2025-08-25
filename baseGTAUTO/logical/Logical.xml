@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="251ED574-7027-534C-D991-BE4DD7DBFA92" mainViewID="33388C03-CFCB-5CB6-49A7-CC6937208448">
+<createdBy>zacky</createdBy>
+<createdTime>2025-08-25 15:52:23 UTC</createdTime>
+<ownerDesignName>baseGTAUTO</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

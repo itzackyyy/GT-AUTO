@@ -1,0 +1,141 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="ED1BA2D0-C815-A317-7242-DD14EE554566" name="Cliente">
+<createdBy>zacky</createdBy>
+<createdTime>2025-08-25 15:52:45 UTC</createdTime>
+<ownerDesignName>baseGTAUTO</ownerDesignName>
+<engineerTo>
+<item key="0C5693F4-2F3C-0DC8-9319-9352B9549643" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="rutCliente" id="082CCC42-018E-F339-FE96-639C23FFC37C">
+<createdBy>zacky</createdBy>
+<createdTime>2025-08-25 15:53:06 UTC</createdTime>
+<comment><![CDATA[Rut del cliente sin dígito verificador]]></comment>
+<ownerDesignName>baseGTAUTO</ownerDesignName>
+<engineerTo>
+<item key="0C5693F4-2F3C-0DC8-9319-9352B9549643" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dvrutCliente" id="7B2DEE93-9751-1140-21B7-1838A4681431">
+<createdBy>zacky</createdBy>
+<createdTime>2025-08-25 15:55:03 UTC</createdTime>
+<comment><![CDATA[Dígito verificador del rut del cliente
+]]></comment>
+<ownerDesignName>baseGTAUTO</ownerDesignName>
+<engineerTo>
+<item key="0C5693F4-2F3C-0DC8-9319-9352B9549643" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombreCliente" id="E5FB0B90-D5D1-F8EA-12B2-10877B30BB53">
+<createdBy>zacky</createdBy>
+<createdTime>2025-08-25 15:55:41 UTC</createdTime>
+<ownerDesignName>baseGTAUTO</ownerDesignName>
+<engineerTo>
+<item key="0C5693F4-2F3C-0DC8-9319-9352B9549643" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="segundoNombreCliente" id="E7C85074-DC71-DCF1-0C47-776E1D197169">
+<createdBy>zacky</createdBy>
+<createdTime>2025-08-25 15:56:03 UTC</createdTime>
+<ownerDesignName>baseGTAUTO</ownerDesignName>
+<engineerTo>
+<item key="0C5693F4-2F3C-0DC8-9319-9352B9549643" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="apellitoPaternoCliente" id="63B96506-7370-F9D5-DB33-8D027BC24EC7">
+<createdBy>zacky</createdBy>
+<createdTime>2025-08-25 15:56:27 UTC</createdTime>
+<ownerDesignName>baseGTAUTO</ownerDesignName>
+<engineerTo>
+<item key="0C5693F4-2F3C-0DC8-9319-9352B9549643" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="apellitoMaternoCliente" id="9ACD4498-01CB-CC2A-8C3A-BB09946037DA">
+<createdBy>zacky</createdBy>
+<createdTime>2025-08-25 15:56:46 UTC</createdTime>
+<ownerDesignName>baseGTAUTO</ownerDesignName>
+<engineerTo>
+<item key="0C5693F4-2F3C-0DC8-9319-9352B9549643" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="edadCliente" id="6C1A5037-D3C5-74C9-E32C-E587BA69E6BA">
+<createdBy>zacky</createdBy>
+<createdTime>2025-08-25 15:57:06 UTC</createdTime>
+<ownerDesignName>baseGTAUTO</ownerDesignName>
+<engineerTo>
+<item key="0C5693F4-2F3C-0DC8-9319-9352B9549643" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipoLicenciaCliente" id="14355346-94C4-8378-83EC-D94A954F303F">
+<createdBy>zacky</createdBy>
+<createdTime>2025-08-25 15:57:26 UTC</createdTime>
+<ownerDesignName>baseGTAUTO</ownerDesignName>
+<engineerTo>
+<item key="0C5693F4-2F3C-0DC8-9319-9352B9549643" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="8C80CC9E-025B-3758-8E98-82AE5B966A40" name="Cliente PK">
+<createdBy>zacky</createdBy>
+<createdTime>2025-08-25 15:53:25 UTC</createdTime>
+<ownerDesignName>baseGTAUTO</ownerDesignName>
+<engineerTo>
+<item key="0C5693F4-2F3C-0DC8-9319-9352B9549643" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>082CCC42-018E-F339-FE96-639C23FFC37C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

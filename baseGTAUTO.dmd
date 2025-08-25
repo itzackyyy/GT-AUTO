@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="baseGTAUTO" id="489324EE-6F5F-0B2B-47B9-1D18842D575D" version="3.5">
+<createdBy>zacky</createdBy>
+<createdTime>2025-08-25 15:52:23 UTC</createdTime>
+<ownerDesignName>baseGTAUTO</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>489324EE-6F5F-0B2B-47B9-1D18842D575D</designId>
+</OSDM_Design>
